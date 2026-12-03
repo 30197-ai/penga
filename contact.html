@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ติดต่อ | ทอรุ้ง ชัยศิริ</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Thai:wght@600;700&family=Sarabun:wght@400;500;600&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script src="assets/site.js"></script>
+</head>
+<body data-page="contact.html" class="bg-blush-50 text-blush-900 font-body antialiased">
+<div id="nav"></div>
+<main class="max-w-6xl mx-auto px-5 pt-12">
+  <h1 class="font-head font-bold text-4xl md:text-5xl">ติดต่อฉัน</h1>
+  <div class="mt-10 grid md:grid-cols-2 gap-10">
+    <div>
+      <ul class="space-y-3">
+        <li class="p-4 bg-white rounded-2xl border border-blush-200"><p class="text-sm text-ash">อีเมล</p><a href="mailto:torung.c@example.com" class="font-semibold">torung.c@example.com</a></li>
+        <li class="p-4 bg-white rounded-2xl border border-blush-200"><p class="text-sm text-ash">โทรศัพท์</p><a href="tel:0812345678" class="font-semibold">081-234-5678</a></li>
+        <li class="p-4 bg-white rounded-2xl border border-blush-200"><p class="text-sm text-ash">Line ID</p><p class="font-semibold">@torung.c</p></li>
+        <li class="p-4 bg-white rounded-2xl border border-blush-200"><p class="text-sm text-ash">Instagram</p><p class="font-semibold">@torung.c</p></li>
+      </ul>
+      <div class="mt-6 flex gap-4 p-4 bg-blush-100 rounded-2xl w-fit">
+      <figure class="text-center">
+        <!-- เปลี่ยนเป็นรูป QR Code Line ของคุณ: images/line-qr.png -->
+        <img src="https://images.unsplash.com/photo-1595079676339-1534801ad6cf?auto=format&fit=crop&w=400&q=80" alt="QR Code Line" class="w-32 aspect-square object-cover rounded-xl border-4 border-white">
+        <figcaption class="text-xs text-ash mt-1">QR Code Line</figcaption>
+      </figure>
+      <figure class="text-center">
+        <!-- เปลี่ยนเป็นรูป QR Code Instagram ของคุณ: images/ig-qr.png -->
+        <img src="https://images.unsplash.com/photo-1611162617213-7d7a39e9b1d7?auto=format&fit=crop&w=400&q=80" alt="QR Code Instagram" class="w-32 aspect-square object-cover rounded-xl border-4 border-white">
+        <figcaption class="text-xs text-ash mt-1">QR Code Instagram</figcaption>
+      </figure>
+      </div>
+    </div>
+    <form id="cf" class="bg-white rounded-3xl border border-blush-200 p-6 space-y-4">
+      <label class="block"><span class="text-sm font-semibold">ชื่อ</span><input required class="mt-1 w-full rounded-xl border border-blush-200 px-4 py-2 focus:outline-none focus:ring-2 focus:ring-blush-300"></label>
+      <label class="block"><span class="text-sm font-semibold">อีเมล</span><input type="email" required class="mt-1 w-full rounded-xl border border-blush-200 px-4 py-2 focus:outline-none focus:ring-2 focus:ring-blush-300"></label>
+      <label class="block"><span class="text-sm font-semibold">ข้อความ</span><textarea required rows="5" class="mt-1 w-full rounded-xl border border-blush-200 px-4 py-2 focus:outline-none focus:ring-2 focus:ring-blush-300"></textarea></label>
+      <button class="px-6 py-3 rounded-full bg-blush-500 text-white font-semibold hover:bg-blush-700">ส่งข้อความ</button>
+      <p id="ok" class="hidden text-sm text-blush-700">ส่งข้อความเรียบร้อยแล้ว (ตัวอย่าง: ยังไม่ได้เชื่อมระบบส่งจริง)</p>
+    </form>
+  </div>
+</main>
+<script>
+/* ฟอร์มตัวอย่าง: ถ้าต้องการให้ส่งอีเมลจริง ให้ใช้บริการเช่น Formspree แล้วใส่ action ในแท็ก form */
+cf.onsubmit=e=>{e.preventDefault();ok.classList.remove('hidden');cf.reset()};
+</script>
+<div id="footer"></div>
+</body>
+</html>

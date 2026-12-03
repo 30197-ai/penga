@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ผลงาน | ทอรุ้ง ชัยศิริ</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Thai:wght@600;700&family=Sarabun:wght@400;500;600&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script src="assets/site.js"></script>
+</head>
+<body data-page="projects.html" class="bg-blush-50 text-blush-900 font-body antialiased">
+<div id="nav"></div>
+<main class="max-w-6xl mx-auto px-5 pt-12">
+  <h1 class="font-head font-bold text-4xl md:text-5xl">ผลงานและโครงงาน</h1>
+  <div class="mt-8 flex flex-wrap gap-2" id="filters">
+    <button data-f="all" class="f px-4 py-2 rounded-full text-sm font-semibold bg-blush-500 text-white">ทั้งหมด</button>
+    <button data-f="academic" class="f px-4 py-2 rounded-full text-sm font-semibold bg-blush-100 text-blush-700">วิชาการ</button>
+    <button data-f="creative" class="f px-4 py-2 rounded-full text-sm font-semibold bg-blush-100 text-blush-700">กิจกรรม/สร้างสรรค์</button>
+  </div>
+  <div id="grid" class="mt-8 grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <article class="card bg-white rounded-2xl overflow-hidden border border-blush-200 flex flex-col" data-cat="academic">
+      <!-- เปลี่ยนเป็นภาพปกผลงานชิ้นที่ 1: images/project1.jpg -->
+      <img src="https://images.unsplash.com/photo-1532094349884-543bc11b234d?auto=format&fit=crop&w=800&q=80" alt="โครงงานตรวจคุณภาพน้ำในคลองแสนแสบ" class="aspect-video w-full object-cover">
+      <div class="p-5 flex flex-col flex-1">
+        <span class="text-xs font-semibold text-blush-700 bg-blush-100 rounded-full px-3 py-1 self-start">วิชาการ</span>
+        <h3 class="font-head font-bold text-lg mt-3">โครงงานตรวจคุณภาพน้ำในคลองแสนแสบ</h3>
+        <p class="text-sm text-ash mt-1 flex-1">ศึกษาค่า pH และออกซิเจนละลายน้ำ 5 จุดตลอดคลอง เก็บข้อมูล 3 เ…</p>
+        <button class="open mt-4 px-4 py-2 rounded-full bg-blush-500 text-white text-sm font-semibold hover:bg-blush-700 self-start" data-title="โครงงานตรวจคุณภาพน้ำในคลองแสนแสบ" data-desc="ศึกษาค่า pH และออกซิเจนละลายน้ำ 5 จุดตลอดคลอง เก็บข้อมูล 3 เดือน สรุปผลเป็นแผนที่สี ชนะเลิศงานวิทยาศาสตร์ระดับโรงเรียน ปี 2568" data-cat="วิชาการ">ดูรายละเอียด</button>
+      </div>
+    </article>
+    <article class="card bg-white rounded-2xl overflow-hidden border border-blush-200 flex flex-col" data-cat="academic">
+      <!-- เปลี่ยนเป็นภาพปกผลงานชิ้นที่ 2: images/project2.jpg -->
+      <img src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?auto=format&fit=crop&w=800&q=80" alt="แอปช่วยจัดตารางอ่านหนังสือ" class="aspect-video w-full object-cover">
+      <div class="p-5 flex flex-col flex-1">
+        <span class="text-xs font-semibold text-blush-700 bg-blush-100 rounded-full px-3 py-1 self-start">วิชาการ</span>
+        <h3 class="font-head font-bold text-lg mt-3">แอปช่วยจัดตารางอ่านหนังสือ</h3>
+        <p class="text-sm text-ash mt-1 flex-1">เขียนด้วย JavaScript ให้เพื่อนในห้อง 40 คนใช้ทดลอง ปรับปรุงต…</p>
+        <button class="open mt-4 px-4 py-2 rounded-full bg-blush-500 text-white text-sm font-semibold hover:bg-blush-700 self-start" data-title="แอปช่วยจัดตารางอ่านหนังสือ" data-desc="เขียนด้วย JavaScript ให้เพื่อนในห้อง 40 คนใช้ทดลอง ปรับปรุงตามความเห็น 2 รอบ ลดเวลาจัดตารางจาก 30 เหลือ 5 นาที" data-cat="วิชาการ">ดูรายละเอียด</button>
+      </div>
+    </article>
+    <article class="card bg-white rounded-2xl overflow-hidden border border-blush-200 flex flex-col" data-cat="academic">
+      <!-- เปลี่ยนเป็นภาพปกผลงานชิ้นที่ 3: images/project3.jpg -->
+      <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=800&q=80" alt="สำรวจพฤติกรรมการนอนของนักเรียน ม.ปลาย" class="aspect-video w-full object-cover">
+      <div class="p-5 flex flex-col flex-1">
+        <span class="text-xs font-semibold text-blush-700 bg-blush-100 rounded-full px-3 py-1 self-start">วิชาการ</span>
+        <h3 class="font-head font-bold text-lg mt-3">สำรวจพฤติกรรมการนอนของนักเรียน ม.ปลาย</h3>
+        <p class="text-sm text-ash mt-1 flex-1">เก็บแบบสอบถาม 320 ชุด วิเคราะห์ด้วยสถิติเบื้องต้น และนำเสนอเ…</p>
+        <button class="open mt-4 px-4 py-2 rounded-full bg-blush-500 text-white text-sm font-semibold hover:bg-blush-700 self-start" data-title="สำรวจพฤติกรรมการนอนของนักเรียน ม.ปลาย" data-desc="เก็บแบบสอบถาม 320 ชุด วิเคราะห์ด้วยสถิติเบื้องต้น และนำเสนอเป็นอินโฟกราฟิก ได้รับเลือกนำเสนอในงานวิชาการโรงเรียน" data-cat="วิชาการ">ดูรายละเอียด</button>
+      </div>
+    </article>
+    <article class="card bg-white rounded-2xl overflow-hidden border border-blush-200 flex flex-col" data-cat="creative">
+      <!-- เปลี่ยนเป็นภาพปกผลงานชิ้นที่ 4: images/project4.jpg -->
+      <img src="https://images.unsplash.com/photo-1513364776144-60967b0f800f?auto=format&fit=crop&w=800&q=80" alt="ชุดโปสเตอร์รณรงค์ลดขยะพลาสติก" class="aspect-video w-full object-cover">
+      <div class="p-5 flex flex-col flex-1">
+        <span class="text-xs font-semibold text-blush-700 bg-blush-100 rounded-full px-3 py-1 self-start">กิจกรรม/สร้างสรรค์</span>
+        <h3 class="font-head font-bold text-lg mt-3">ชุดโปสเตอร์รณรงค์ลดขยะพลาสติก</h3>
+        <p class="text-sm text-ash mt-1 flex-1">ออกแบบโปสเตอร์ 4 ชิ้นด้วยภาพวาดมือและตัวอักษร ติดตามจุดคัดแย…</p>
+        <button class="open mt-4 px-4 py-2 rounded-full bg-blush-500 text-white text-sm font-semibold hover:bg-blush-700 self-start" data-title="ชุดโปสเตอร์รณรงค์ลดขยะพลาสติก" data-desc="ออกแบบโปสเตอร์ 4 ชิ้นด้วยภาพวาดมือและตัวอักษร ติดตามจุดคัดแยกขยะของโรงเรียน ได้รับรางวัลชมเชยระดับเขต" data-cat="กิจกรรม/สร้างสรรค์">ดูรายละเอียด</button>
+      </div>
+    </article>
+    <article class="card bg-white rounded-2xl overflow-hidden border border-blush-200 flex flex-col" data-cat="creative">
+      <!-- เปลี่ยนเป็นภาพปกผลงานชิ้นที่ 5: images/project5.jpg -->
+      <img src="https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?auto=format&fit=crop&w=800&q=80" alt="โครงการติวเพื่อนน้อง ชุมชนห้วยขวาง" class="aspect-video w-full object-cover">
+      <div class="p-5 flex flex-col flex-1">
+        <span class="text-xs font-semibold text-blush-700 bg-blush-100 rounded-full px-3 py-1 self-start">กิจกรรม/สร้างสรรค์</span>
+        <h3 class="font-head font-bold text-lg mt-3">โครงการติวเพื่อนน้อง ชุมชนห้วยขวาง</h3>
+        <p class="text-sm text-ash mt-1 flex-1">เป็นหัวหน้าโครงการ รวมอาสาสมัคร 15 คน สอนเด็ก ป.4–ป.6 ทุกเสา…</p>
+        <button class="open mt-4 px-4 py-2 rounded-full bg-blush-500 text-white text-sm font-semibold hover:bg-blush-700 self-start" data-title="โครงการติวเพื่อนน้อง ชุมชนห้วยขวาง" data-desc="เป็นหัวหน้าโครงการ รวมอาสาสมัคร 15 คน สอนเด็ก ป.4–ป.6 ทุกเสาร์ เป็นเวลา 4 เดือน" data-cat="กิจกรรม/สร้างสรรค์">ดูรายละเอียด</button>
+      </div>
+    </article>
+    <article class="card bg-white rounded-2xl overflow-hidden border border-blush-200 flex flex-col" data-cat="creative">
+      <!-- เปลี่ยนเป็นภาพปกผลงานชิ้นที่ 6: images/project6.jpg -->
+      <img src="https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=800&q=80" alt="คอลัมน์ “เล่าเรื่องรอบโรงเรียน” ในวารสารนักเรียน" class="aspect-video w-full object-cover">
+      <div class="p-5 flex flex-col flex-1">
+        <span class="text-xs font-semibold text-blush-700 bg-blush-100 rounded-full px-3 py-1 self-start">กิจกรรม/สร้างสรรค์</span>
+        <h3 class="font-head font-bold text-lg mt-3">คอลัมน์ “เล่าเรื่องรอบโรงเรียน” ในวารสารนักเรียน</h3>
+        <p class="text-sm text-ash mt-1 flex-1">เขียนและสัมภาษณ์บุคลากรในโรงเรียน 8 ตอน ได้รับการตีพิมพ์ในวา…</p>
+        <button class="open mt-4 px-4 py-2 rounded-full bg-blush-500 text-white text-sm font-semibold hover:bg-blush-700 self-start" data-title="คอลัมน์ “เล่าเรื่องรอบโรงเรียน” ในวารสารนักเรียน" data-desc="เขียนและสัมภาษณ์บุคลากรในโรงเรียน 8 ตอน ได้รับการตีพิมพ์ในวารสารประจำภาคเรียน" data-cat="กิจกรรม/สร้างสรรค์">ดูรายละเอียด</button>
+      </div>
+    </article>
+  </div>
+</main>
+<div id="modal" class="hidden fixed inset-0 z-50 bg-black/60 items-center justify-center p-4" role="dialog" aria-modal="true" aria-labelledby="mTitle">
+  <div class="bg-white rounded-3xl max-w-2xl w-full max-h-[90vh] overflow-auto">
+    <!-- รูปใน Modal จะดึงจากการ์ดที่กด ไม่ต้องแก้ตรงนี้ -->
+    <img id="mImg" src="" alt="" class="w-full aspect-video object-cover">
+    <div class="p-6">
+      <span id="mCat" class="text-xs font-semibold text-blush-700 bg-blush-100 rounded-full px-3 py-1"></span>
+      <h2 id="mTitle" class="font-head font-bold text-2xl mt-3"></h2>
+      <p id="mDesc" class="mt-3 text-ash leading-relaxed"></p>
+      <button id="mClose" class="mt-6 px-5 py-2 rounded-full border-2 border-blush-300 text-blush-700 font-semibold hover:bg-blush-100">ปิด</button>
+    </div>
+  </div>
+</div>
+<script>
+const cards=[...document.querySelectorAll('.card')], modal=document.getElementById('modal');
+document.querySelectorAll('.f').forEach(b=>b.onclick=()=>{
+  document.querySelectorAll('.f').forEach(x=>x.className='f px-4 py-2 rounded-full text-sm font-semibold bg-blush-100 text-blush-700');
+  b.className='f px-4 py-2 rounded-full text-sm font-semibold bg-blush-500 text-white';
+  cards.forEach(c=>c.classList.toggle('hidden',b.dataset.f!=='all'&&c.dataset.cat!==b.dataset.f));
+});
+document.querySelectorAll('.open').forEach(b=>b.onclick=()=>{
+  const img=b.closest('.card').querySelector('img');
+  mImg.src=img.src.replace(/w=\d+/,'w=1400'); mImg.alt=img.alt;
+  mTitle.textContent=b.dataset.title; mDesc.textContent=b.dataset.desc; mCat.textContent=b.dataset.cat;
+  modal.classList.remove('hidden'); modal.classList.add('flex'); mClose.focus();
+});
+const close=()=>{modal.classList.add('hidden');modal.classList.remove('flex')};
+mClose.onclick=close; modal.onclick=e=>e.target===modal&&close(); document.addEventListener('keydown',e=>e.key==='Escape'&&close());
+</script>
+<div id="footer"></div>
+</body>
+</html>
